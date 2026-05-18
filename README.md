@@ -43,7 +43,7 @@ USB dongle with TPS63020 buck-boost, WS2812B RGB, ESD-protected (active dev)
 
 ## Notes
 
-Active development. CLAUDE.md notes that the PCB is currently out-of-sync with the schematic - must run 'Update PCB from Schematic' before next fab. Critical issues: R10 must be 22.1k (not 1k), Q4 ORing non-functional, U2 VIO floating. EMC score: 62.5/100.
+Pilot project. CLAUDE.md notes PCB is currently out-of-sync with schematic.
 
 ---
 
